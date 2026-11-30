@@ -3,6 +3,7 @@ title: "Quién construye la antena y quién paga la luz: el modelo híbrido que 
 pubDate: "2026-11-30"
 description: "Bait ganó unas 100 radiobases en la primera licitación privada de Altán y la CFE obtuvo concesión comercial hasta 2056. Dos movimientos de la misma semana que cambian quién arriesga el capital en la red móvil de México, y quién se queda con la parte incómoda: el riesgo de demanda."
 categories: [sociedad-y-telecom, techco-e-ia]
+heroImage: "../../assets/blog/quien-construye-la-antena-y-quien-paga-la-luz.jpg"
 ---
 
 En la misma semana, dos cosas que parecen separadas y en realidad son la misma.
