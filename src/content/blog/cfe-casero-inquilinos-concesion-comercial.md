@@ -3,6 +3,7 @@ title: "El pastel se está haciendo más chico: el dato que la discusión sobre 
 pubDate: "2026-12-03"
 description: "La concesión comercial de la CFE se discute como un problema de competencia desleal. Los números del mercado dicen otra cosa: el mercado móvil perdió 7.6 millones de líneas en un año, dos de sus cuatro operadores están en venta y el gasto de capital se vuelve una apuesta a que el mercado crezca. Cuando el pastel se encoge, la pregunta no es quién compite mejor, sino quién puede sostenerse sin crecer."
 categories: [sociedad-y-telecom]
+heroImage: "../../assets/blog/cfe-casero-inquilinos-concesion-comercial.jpg"
 ---
 
 Hay un ángulo que la discusión sobre competencia desleal suele dejar fuera: el pastel se está haciendo más chico.
