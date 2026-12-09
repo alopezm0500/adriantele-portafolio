@@ -1,0 +1,154 @@
+---
+// Página privada de lectura — Helm, guía de estudio y ensayo para exponer la clase.
+// Ruta: /lectura/helm-clase-estudio/ — uso privado de Adrián, noindex, no se enlaza desde el sitio.
+import Hoja from '../../data/helm-clase-estudio/hoja.md';
+
+const site = Astro.site ?? new URL('https://adriantele-portafolio.pages.dev');
+const canonical = new URL('/lectura/helm-clase-estudio/', site);
+const titulo = 'Helm — guía de estudio para exponer la clase';
+const descripcion =
+  'Cómo preparar la clase de Helm: el hilo en cinco pasos, las doce ideas que hay que poder explicar sin diapositiva, el guion de la demo, el ensayo con tiempos y las preguntas probables.';
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <link rel="canonical" href={canonical.href} />
+    <meta name="theme-color" content="#282828" />
+    <style is:global>
+      :root {
+        --gb-bg: #282828;
+        --gb-card: #3c3836;
+        --gb-line: #504945;
+        --gb-text: #ebdbb2;
+        --gb-muted: #bdae93;
+        --gb-accent: #83a598;
+        --gb-link: #fabd2f;
+        --gb-orange: #fe8019;
+        --gb-max: 780px;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--gb-bg);
+        color: var(--gb-text);
+        font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+          sans-serif;
+        font-size: 17px;
+        line-height: 1.68;
+        -webkit-text-size-adjust: 100%;
+      }
+      main {
+        max-width: var(--gb-max);
+        margin: 0 auto;
+        padding: 28px 18px 96px;
+      }
+      h1 {
+        font-size: clamp(1.6rem, 4.6vw, 2.1rem);
+        line-height: 1.24;
+        margin: 0 0 18px;
+      }
+      .contenido h2 {
+        font-size: clamp(1.18rem, 3.2vw, 1.42rem);
+        line-height: 1.3;
+        margin: 42px 0 12px;
+        padding-top: 20px;
+        border-top: 1px solid var(--gb-line);
+      }
+      .contenido p {
+        margin: 0 0 15px;
+      }
+      .contenido strong {
+        color: var(--gb-text);
+        font-weight: 650;
+      }
+      .contenido ol,
+      .contenido ul {
+        margin: 0 0 18px;
+        padding-left: 22px;
+      }
+      .contenido li {
+        margin: 0 0 9px;
+      }
+      .contenido ol {
+        counter-reset: paso;
+        list-style: none;
+        padding-left: 0;
+      }
+      .contenido ol > li {
+        position: relative;
+        padding: 10px 0 12px 46px;
+        border-top: 1px solid color-mix(in srgb, var(--gb-line) 60%, transparent);
+      }
+      .contenido ol > li::before {
+        counter-increment: paso;
+        content: counter(paso);
+        position: absolute;
+        left: 0;
+        top: 9px;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: color-mix(in srgb, var(--gb-accent) 18%, transparent);
+        color: var(--gb-accent);
+        font-size: 14px;
+        font-weight: 700;
+        text-align: center;
+        line-height: 28px;
+      }
+      .contenido code {
+        font-family: ui-monospace, 'DejaVu Sans Mono', Consolas, monospace;
+        font-size: 0.9em;
+        background: #1d2021;
+        color: var(--gb-link);
+        padding: 1px 5px;
+        border-radius: 4px;
+      }
+      .contenido a {
+        color: var(--gb-link);
+        text-decoration: none;
+        border-bottom: 1px solid color-mix(in srgb, var(--gb-link) 40%, transparent);
+      }
+      .pie {
+        margin-top: 48px;
+        padding-top: 16px;
+        border-top: 1px solid var(--gb-line);
+        font-size: 14px;
+        color: var(--gb-muted);
+      }
+      .pie a {
+        color: var(--gb-accent);
+        border-bottom: 1px solid color-mix(in srgb, var(--gb-accent) 45%, transparent);
+        text-decoration: none;
+      }
+      @media (max-width: 560px) {
+        body {
+          font-size: 16.5px;
+        }
+        .contenido ol > li {
+          padding-left: 40px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article class="contenido">
+        <Hoja />
+      </article>
+      <p class="pie">
+        Lectura privada, fuera de sitemap y RSS. Relacionado:
+        <a href="/lectura/helm-clase-magistral/">el mazo y su guion</a> ·
+        <a href="/lectura/helm-intro-y-comandos-esenciales/">el apunte de comandos</a> ·
+        <a href="/blog/que-hace-helm-si-ya-existe-kubernetes/">el artículo</a>.
+      </p>
+    </main>
+  </body>
+</html>
