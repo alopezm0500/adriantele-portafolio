@@ -3,6 +3,7 @@ title: "AT&T apaga el 3G en septiembre de 2027: la fecha la puso el vendedor"
 pubDate: "2026-12-22"
 description: "El aviso a clientes de AT&T Negocios fija el apagado de la red 3G para septiembre de 2027, medio año después de que debe cerrar la venta a Televisa y Fintech Holdings. La decisión tiene lógica de negocio para quien vende y para quien compra; la factura de cambiar los equipos, no tanto."
 categories: [sociedad-y-telecom]
+heroImage: "../../assets/blog/att-apaga-3g-2027-la-fecha-del-vendedor.jpg"
 ---
 
 El aviso tiene una sola línea importante y conviene leerla despacio: **«la red 3G de AT&T en México será retirada (apagado programado) en septiembre de 2027»**.
