@@ -3,6 +3,7 @@ title: "Starlink probará celular-satélite en México con el bloque de espectro
 pubDate: "2026-12-25"
 description: "La CRT autorizó a Starlink dos años de pruebas de conectividad directa a teléfonos en 15 estados, con 5+5 MHz en la banda PCS: exactamente el Bloque D1 que la licitación IFT-10 dejó desierto en 2021. El experimento es pequeño a propósito y mide tres cosas que no se pueden comprar con dinero."
 categories: [sociedad-y-telecom]
+heroImage: "../../assets/blog/starlink-d2d-mexico-el-bloque-que-nadie-quiso.jpg"
 ---
 
 El título de autorización tiene fecha del Pleno del 30 de octubre de 2026 y notificación formal el 6 de noviembre. Permite a Starlink Satellite Systems México transmitir hacia teléfonos celulares convencionales —sin modificaciones físicas ni de software— desde satélites no geoestacionarios, durante dos años prorrogables que en la práctica llegan hasta noviembre de 2028.
