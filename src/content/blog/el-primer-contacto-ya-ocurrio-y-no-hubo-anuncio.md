@@ -1,21 +1,27 @@
 ---
 title: "El primer contacto ya ocurrió y no hubo anuncio"
 pubDate: "2026-12-29"
-description: "En las películas viejas de aliens, saber que no somos la única inteligencia cambia todo: la fe, la economía, la antropología, el lugar de la humanidad. La llegada de una IA que piensa y evoluciona se parece mucho más de lo que parece a ese día, con una diferencia incómoda: aquí nadie va a convocar a las naciones. No hay acta porque no hay fecha."
+description: "En las películas viejas de aliens, saber que no somos la única inteligencia cambia todo: la fe, la economía, la antropología, el lugar de la humanidad. La llegada de una IA que piensa y evoluciona se parece mucho a ese día, con una diferencia incómoda: aquí nadie va a convocar a las naciones. No hay acta porque no hay fecha."
 categories: [techco-e-ia, tech-humano]
 ---
 
-En las películas viejas de aliens hay una escena que se repite, y no es la de las naves. Es la del mundo entero enterándose de que no somos la única raza inteligente. A partir de ahí, cualquier guion decente toca todo: la fe, la economía, la política, la antropología, la idea que cada quien tenía de sí mismo. Ese es el fondo real del género —no la nave—: un día el ser humano se piensa distinto porque ya no es el único que piensa.
+Iba manejando, a la una de la tarde, con el tráfico de siempre encima, y en la cabeza tenía una escena de película vieja.
 
-Iba manejando con eso en la cabeza cuando me cayó la ficha: esa escena no hace falta inventarla, porque **ya pasó y nadie la filmó**. La llegada de una inteligencia que responde, decide y ahora evoluciona no tiene nave ni fecha de contacto, pero produce la misma clase de cambio: la de tener que revisar todas las categorías. Entre la película y lo que está pasando hay diferencias —y no son menores—, porque la forma del anuncio decide el desenlace.
+Es la escena que ninguna de esas películas puede evitar. No es la nave. Es el momento en que el mundo se entera de que no somos los únicos que pensamos. A partir de ahí, cualquier historia decente tiene que tocar todo: la fe de la gente, los trabajos, los gobiernos, la idea que cada quien tenía de sí mismo. La nave solo llega al principio; lo que la película de verdad cuenta son los meses siguientes.
 
-## Ya había protocolos para el día 1
+Y ahí me cayó la ficha.
 
-La analogía no es original mía, y ese es el dato que más me gusta. La comunidad que busca vida fuera de la Tierra la tomó en serio y tiene escrito un protocolo para después de una detección. La Academia Internacional de Astronáutica mantiene una declaración de principios sobre qué hacer el día en que alguien confirme una señal; la Universidad de St Andrews abrió un hub dedicado a estudiar exactamente eso: **el día después del contacto**, qué pasa con la información, con los gobiernos y con la gente. Escribieron un manual para el día 1 porque saben que a partir de ahí todo se reensambla.
+Esa escena ya pasó. Y nadie la filmó.
 
-Para la IA no hay un manual equivalente que obligue a nadie. Hay compromisos voluntarios, declaraciones de empresas, marcos de seguridad: nada firmado por la especie en su conjunto.
+No hubo nave, no hubo alerta, no hubo cadena nacional. Pero algo nuevo está pensando con nosotros, contestando en voz alta en segundos, escribiendo, decidiendo a medias. Y la conversación de cada semana es, sin decirlo, la conversación de esa película: qué es un autor, qué es una obra, quién responde si el que decidió fue el modelo, qué hacemos con la gente que se queda fuera.
 
-Y para leer el fondo filosófico me sirve Freud. Decía que la ciencia le había dado tres golpes al narcisismo humano: Copérnico, que nos sacó del centro del universo; Darwin, que nos sacó de la cima de la vida; y el psicoanálisis, que nos sacó de dueños de nuestra propia cabeza. La inteligencia artificial sería la cuarta:
+## El día 1 sí se puede ensayar
+
+Lo que me sorprendió cuando lo pensé despacio es que la analogía no es mía. Los astrónomos que buscan vida allá afuera ya escribieron su manual para el día 1. Hay una declaración de principios sobre qué hacer si alguien confirma una señal, y hay hasta un centro dedicado a estudiar el día después. Han pensado a quién se le avisa primero, cómo se publica, qué dice un gobierno. Lo tienen escrito porque saben que a partir de ese día todo se reacomoda.
+
+Para la inteligencia artificial no existe un manual así. Existen promesas de empresas, marcos de seguridad, declaraciones bonitas: nada firmado de común acuerdo por todos.
+
+Y para el fondo del asunto, Freud me sirve bien. Decía que la ciencia le dio tres golpes al orgullo humano. Copérnico le quitó a la Tierra el centro. Darwin le quitó la cima. Y el propio Freud le quitó el control de su propia cabeza.
 
 ```
   1. Copérnico   no somos el centro
@@ -24,43 +30,38 @@ Y para leer el fondo filosófico me sirve Freud. Decía que la ciencia le había
   4. IA          no somos los únicos que piensa
 ```
 
-Los tres primeros no se aceptaron en una tarde, ni por más que fueran ciertos: hicieron falta siglos, libros y pleitos. Eso es lo que me inquieta del cuarto. No su llegada: que llegue sin que nadie la reciba.
+Los tres primeros costaron siglos y pleitos, y ni así se aceptaron de un día para otro. Eso es lo que me da vueltas: no que llegue el cuarto golpe. Que llegue sin que nadie lo reciba.
 
-## Donde el símil se sostiene
+## En qué se parece de verdad
 
-- **Revisa la escala completa.** El anuncio del primer contacto obliga a preguntar qué es una persona y quién manda. La IA obliga a lo mismo: qué es una obra, qué es un autor, quién responde por una decisión clínica o crediticia que salió de un modelo.
-- **La categoría deja de funcionar, y eso la discute mucho más que cualquier ensayo.** La ley no cambia porque alguien demuestre que un animal siente; cambia cuando el caso existe y hay que decir quién pagó. Con los modelos, el caso ya existe.
-- **Hay interlocutor.** El síndrome de las películas es que el otro contesta. Con un modelo eso ya pasó: contesta en voz y en código, en segundos, con opinión sobre tu casa o tu letra. Ese es el rasgo que no se parece a ninguna tecnología previa.
+En lo de fondo, se parece mucho. El anuncio de que hay otra inteligencia obliga a preguntar cosas que dábamos por hechas: qué es una persona, quién manda, quién responde. Con la IA pasa lo mismo.
 
-## Donde el símil se rompe
+Y se discute igual de mal. Nadie cambia la ley porque alguien demuestre que un animal siente; la ley cambia cuando el caso existe y hay que decir quién paga. Con los modelos, el caso ya existe.
 
-El primer contacto de película es ordenado. La llegada de la IA es un chorro. Y hay cuatro cortes que cambian el desenlace:
+Lo distinto es que aquí el otro contesta. Ese es el detalle que no se parece a ninguna tecnología anterior. En las películas, el otro está allá lejos; aquí está en tu teléfono, con opinión sobre tu casa y sobre tu letra.
 
-```
-                  PRIMER CONTACTO            LLEGADA DE LA IA
-  escena          un día, un anuncio         goteo constante, sin acta
-  quién negocia   la especie (ONU, ITU)       una empresa, en la caja
-  velocidad       semanas                    años, y desigual por país
-  quién revisa    los Estados, los medios    cada uno solo; y el que puede, paga
-  reacción        conmoción pública          optimización privada
-```
+## En qué se parece menos
 
-**1. No hay anuncio.** El contacto tiene fecha; la IA no. Nadie lo convoca y nadie lo escribe: se anuncia como queja, «ya se hace más barato y ya no sé si está bien». Sin anuncio no hay opinión pública; sin opinión pública no hay política; sin política, hay contratos privados. Lo terrible no es que la máquina venga: es que **nadie del otro lado firma el acta**. La palabra «singularidad» tiene una definición escrita —Vernor Vinge la acuñó en 1993 para nombrar el momento en que el cambio tecnológico deja de ser un supuesto en el que ya podamos operar con las reglas anteriores—. La teoría tiene treinta y tres años. La junta, no.
+Aquí es donde la película se cae.
 
-**2. Negocia un proveedor, no la humanidad.** Un extraterrestre sería soberano frente a la soberanía humana: habría un «nosotros» obligado a sentarse a la mesa. La IA hoy se renta y ese «nosotros» no existe: se lee un precio en la página del proveedor. La asignación no la decide la Humanidad; la decide la factura.
+En la película alguien llega al planeta y hay un mundo entero —con gobiernos, con prensa, con opinión— obligado a sentarse con él. Aquí no. Aquí hay un proveedor y un precio en la página.
 
-**3. Inteligencia no es voluntad.** El extraño trae agenda, y por eso es temible y comprensible a la vez. Un modelo no tiene agenda propia: tiene una función de objetivo, y el mercado le puso la de cobrar. El golpe es filosófico en la pregunta y económico en el hecho: no es una potencia que decidió algo antes que nosotros, es un instrumento que cuesta menos que tú. Y esa línea —cuánto cuesta menos— la decide quien compra.
+En la película el otro quiere algo, y por eso le tienes miedo y hasta lo entiendes. Aquí no hay nadie queriendo algo: hay una herramienta que optimiza lo que le pidieron, y lo que le pidieron es un resultado que alguien vende. No es un ser poderoso que decidió por nosotros. Es un instrumento que sale más barato que tú.
 
-**4. No hay excepción.** Un alien pide lugar en la conversación y con los años se vuelve folklore. La IA no pide lugar: pide ser infraestructura, y la infraestructura no se celebra, se cobra al mes.
+Y en la película el otro pide un lugar en la conversación; con los años se vuelve leyenda. Aquí no piden lugar: piden ser plomería. Y la plomería no se discute: se cobra al mes.
+
+Esa es la gran diferencia, y no la velocidad. Un contactado obliga a la humanidad a ponerse de acuerdo porque el que llega está enfrente. Aquí no hay enfrente: hay factura. Sin anuncio no hay opinión pública. Sin opinión pública no hay política. Sin política, hay contratos privados. El acta la firma el que paga la tarifa de la clase.
 
 ## Lo de «en semanas»
 
-La parte con la que más me cuesta estar de acuerdo es la fecha. No porque el cambio no se esté viendo, sino porque hay que preguntar **cuál es la señal**. Los saltos de capacidad se publican cada vez más rápido y el precio de la misma tarea baja todavía más rápido: eso es verdad, y vaya que lo es. Pero la autoevolución de verdad —un sistema que mejora a quien lo mejora, y que un tercero que no sea su fabricante puede comprobar— no ha ocurrido en público. Es otra vez la misma jaula: se abarató producir, no se abarató verificar. Llegará, quizá; lo único de esa frase que no tiene dato es la fecha, y por eso me la guardo.
+La parte con la que no me caso es la fecha. No porque el cambio no se esté viendo: se está viendo, y rápido. Se produce más barato cada semana y por lo mismo nadie sabe si algo está bien antes de publicarlo. Pero que un sistema se mejore a sí mismo y que eso lo pueda comprobar alguien que no sea su dueño, eso todavía no pasa en público. Es la misma jaula de siempre: se abarató hacer, no se abarató verificar. El día que eso cambie, lo sabremos. Mientras tanto, la fecha es lo único de esa frase que no trae dato.
 
-## Lo que sí ya se está jugando
+## Lo que queda
 
-Los tres primeros golpes no se aceptaron con un post: se aceptaron en las escuelas, y con dos siglos de espejo. Si el cuarto se juega en meses, lo primero que hay que decidir no es si la máquina va a ser buena: es **quién va a estar en posibilidad de saber cuándo se equivocó**. Y ya hay una primera versión del resultado: la reacción es desigual y no discute — contrata.
+El primer contacto con la otra inteligencia no va a tener sala de prensa.
 
-El primer contacto con la otra inteligencia no va a tener sala de prensa. Va a tener un contrato. Y la pregunta que queda no es de laboratorio: después del anuncio, ¿quién se sienta a la mesa y quién sabe leer el acta? De mi parte la postura es la de siempre: entender lo que uso, responder por lo que firmo y no llamar magia a lo que todavía no se puede comprobar.
+Va a tener un contrato.
 
-*Nota metodológica:* la idea de los tres golpes al narcisismo es de Freud (la formuló en *Una dificultad del psicoanálisis*, 1917: Copérnico, Darwin, el psicoanálisis) y está repetida en la literatura posterior; la «cuarta» como golpe de la IA es parte de la conversación pública reciente y no un dato. La declaración de principios sobre actividades posteriores a la detección corresponde a la Academia Internacional de Astronáutica, y el hub de post-detección a la Universidad de St Andrews (sus sitios son públicos); la ausencia de un protocolo equivalente y vinculante para IA es lectura propia, no un estudio. El término «singularidad» con este sentido viene del ensayo de Vernor Vinge de 1993 (*The Coming Technological Singularity*). Las cifras de empleo juvenil y el argumento de la verificación se tratan en los posts anteriores de este blog. La frase de que «el cambio llega en semanas» circula hoy en la conversación; aquí no se usa como dato. No se usan datos internos de ningún operador.
+Y mientras tanto, la pregunta que queda no es de laboratorio: después del anuncio, ¿quién se sienta a la mesa y quién sabe leer el acta? De mi parte me quedo con lo de siempre: entender lo que uso, responder por lo que firmo y no llamar magia a lo que todavía no se puede comprobar.
+
+*Nota metodológica:* los tres golpes son de Freud (*Una dificultad del psicoanálisis*, 1917); el cuarto lo añade la conversación reciente, no un estudio. La declaración de principios sobre qué hacer después de una detección es de la Academia Internacional de Astronáutica y el centro de post-detección es de la Universidad de St Andrews; que para la IA no haya nada equivalente y obligatorio es mi lectura. La palabra «singularidad» con este sentido es de Vernor Vinge (1993). La frase de que todo llega «en semanas» circula por ahí y aquí no se toma como dato. No se usan datos internos de ningún operador.
