@@ -3,6 +3,7 @@ title: "El primer contacto ya ocurrió y no hubo anuncio"
 pubDate: "2026-12-29"
 description: "En las películas viejas de aliens, saber que no somos la única inteligencia cambia todo: la fe, la economía, la antropología, el lugar de la humanidad. La llegada de una IA que piensa y evoluciona se parece mucho a ese día, con una diferencia incómoda: aquí nadie va a convocar a las naciones. No hay acta porque no hay fecha."
 categories: [techco-e-ia, tech-humano]
+heroImage: "../../assets/blog/el-primer-contacto-ya-ocurrio-y-no-hubo-anuncio.jpg"
 ---
 
 Iba manejando, a la una de la tarde, con el tráfico de siempre encima, y en la cabeza tenía una escena de película vieja.
