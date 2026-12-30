@@ -17,7 +17,7 @@ No hubo nave, no hubo alerta, no hubo cadena nacional. Pero algo nuevo está pen
 
 ## El día 1 sí se puede ensayar
 
-Lo que me sorprendió cuando lo pensé despacio es que la analogía no es mía. Los astrónomos que buscan vida allá afuera ya escribieron su manual para el día 1. Hay una declaración de principios sobre qué hacer si alguien confirma una señal, y hay hasta un centro dedicado a estudiar el día después. Han pensado a quién se le avisa primero, cómo se publica, qué dice un gobierno. Lo tienen escrito porque saben que a partir de ese día todo se reacomoda.
+Lo que me sorprendió cuando lo pensé despacio es que la analogía no es mía. Los astrónomos que llevan décadas escuchando el cielo —la gente del SETI— ya escribieron su manual para el día 1. Hay una declaración de principios sobre qué hacer si alguien confirma una señal, y hay hasta un centro dedicado a estudiar el día después. Han pensado a quién se le avisa primero, cómo se publica, qué dice un gobierno. Lo tienen escrito porque saben que a partir de ese día todo se reacomoda.
 
 Para la inteligencia artificial no existe un manual así. Existen promesas de empresas, marcos de seguridad, declaraciones bonitas: nada firmado de común acuerdo por todos.
 
@@ -64,4 +64,4 @@ Va a tener un contrato.
 
 Y mientras tanto, la pregunta que queda no es de laboratorio: después del anuncio, ¿quién se sienta a la mesa y quién sabe leer el acta? De mi parte me quedo con lo de siempre: entender lo que uso, responder por lo que firmo y no llamar magia a lo que todavía no se puede comprobar.
 
-*Nota metodológica:* los tres golpes son de Freud (*Una dificultad del psicoanálisis*, 1917); el cuarto lo añade la conversación reciente, no un estudio. La declaración de principios sobre qué hacer después de una detección es de la Academia Internacional de Astronáutica y el centro de post-detección es de la Universidad de St Andrews; que para la IA no haya nada equivalente y obligatorio es mi lectura. La palabra «singularidad» con este sentido es de Vernor Vinge (1993). La frase de que todo llega «en semanas» circula por ahí y aquí no se toma como dato. No se usan datos internos de ningún operador.
+*Nota metodológica:* el marco del día 1 viene de la comunidad que busca vida fuera de la Tierra (SETI); los tres golpes son de Freud (*Una dificultad del psicoanálisis*, 1917); el cuarto lo añade la conversación reciente, no un estudio. La declaración de principios sobre qué hacer después de una detección es de la Academia Internacional de Astronáutica y el centro de post-detección es de la Universidad de St Andrews; que para la IA no haya nada equivalente y obligatorio es mi lectura. La palabra «singularidad» con este sentido es de Vernor Vinge (1993). La frase de que todo llega «en semanas» circula por ahí y aquí no se toma como dato. No se usan datos internos de ningún operador.
