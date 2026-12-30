@@ -41,6 +41,10 @@ Y se discute igual de mal. Nadie cambia la ley porque alguien demuestre que un a
 
 Lo distinto es que aquí el otro contesta. Ese es el detalle que no se parece a ninguna tecnología anterior. En las películas, el otro está allá lejos; aquí está en tu teléfono, con opinión sobre tu casa y sobre tu letra.
 
+Y hay una pregunta que ninguna de esas películas se brinca: si aparece una inteligencia superior, ¿qué lugar le queda a la humanidad? Quién es el más listo del cuarto, quién decide, para qué sirve entonces un humano. Cualquier historia decente dedica su segunda mitad a eso, porque la llegada no duele por la nave: duele por el espejo. Con la IA hacemos como si la pregunta no tocara, cuando es la misma.
+
+Solo que aquí hay un detalle que no me deja tranquilo. En la película la inteligencia superior se descubre: alguien la halla en el fondo del cielo y a nosotros nos toca reacomodarnos, con el consuelo de no haberlo pedido. Acá no la encontramos. La estamos armando entre todos, un experimento a la vez, casi jugando a crear una inteligencia superior. Y esa parte —la de jugar— es la que más me cuesta soltar: nadie ha decidido todavía qué lugar le toca a la humanidad en la mesa, ni quién contesta cuando el resultado no es el que queríamos.
+
 ## En qué se parece menos
 
 Aquí es donde la película se cae.
