@@ -52,6 +52,38 @@ Y en la película el otro pide un lugar en la conversación; con los años se vu
 
 Esa es la gran diferencia, y no la velocidad. Un contactado obliga a la humanidad a ponerse de acuerdo porque el que llega está enfrente. Aquí no hay enfrente: hay factura. Sin anuncio no hay opinión pública. Sin opinión pública no hay política. Sin política, hay contratos privados. El acta la firma el que paga la tarifa de la clase.
 
+## Y a mí, ¿qué me cambia?
+
+Lo primero que noté fue una pregunta distinta. Antes de un problema, lo primero que me preguntaba era «¿quién sabe esto?». Ahora, muchas veces, es «¿esto ya lo tiene alguien?». No es una pregunta más lista; es otra, y me obliga a un examen incómodo.
+
+Porque lo que me obliga a cuestionar no es que la máquina haga mi trabajo. Es que tanto tiempo me creí necesario por saber hacer. Si lo que me hacía valioso era la habilidad —escribir el script, armar la configuración, leer la norma— y eso ahora sale en segundos, ¿qué quedo siendo? La respuesta corta es que la parte que sigue valiendo no está en el hacer: está en decidir qué sí se hace, en reconocer cuándo está mal y en firmar. Lo que no se delega es la operación. Pero esa frase la repetía de dientes para afuera hasta que me tocó vivirla.
+
+Hay algo más personal, y es menos bonito. A uno lo criaron con la idea de que el esfuerzo y la inteligencia se reconocen porque a uno le salen cosas que a otros no. Ese espejo se rompe. Cuando cualquiera escribe algo decente en un minuto, el orgullo de los años de oficio se queda sin escenario. Lo he visto pasar en una junta, en la cara de alguien, y no es lo que llamamos miedo al reemplazo. Se parece más a la vergüenza.
+
+Y para los que empiezan es peor, pero al revés de como se cuenta. El joven ya puede producir lo que antes tomaba años; lo que no tiene es con qué saber si lo que produjo está bien. La escalera donde uno aprendía haciendo los trabajos sencillos ya no está: se pasó del escalón de abajo al de arriba y se quedó en el aire.
+
+Resumiendo lo mío: no tengo tanto miedo de que me quite el puesto. Tengo la sospecha de que me quita la excusa.
+
+## Cómo reacciona el mercado
+
+El mercado no se sorprende: cotiza. Para cuando hay una conversación moral, ya llevaba semanas de precio.
+
+Y no reacciona con declaraciones: reacciona en la factura. Cada mes algo cuesta menos que el mes anterior, y el que lo compra no saca comunicado. Ahí no hay voto, hay firma.
+
+Tampoco le pega igual a todo. Primero se abaratan las cosas que se cobraban por hacer: un texto, un resumen, un dibujo, un informe. Después viene la parte incómoda, la de los errores que cuestan caro: el barato deja de importar y lo que sube de precio es quien puede revisar. En un mundo donde cualquiera produce, lo escaso se vuelve saber si está bien. Y lo escaso, por lo tanto, se vende: la revisión, el seguro, la firma de alguien que responde.
+
+Eso es lo que más me cuesta digerir de la película. Allá el contacto se resolvía con un consejo de sabios; acá se resuelve con un contrato que dice quién paga si algo sale mal. Y ese contrato lo redactó alguien que nunca vio ninguna nave.
+
+## Y la sociedad
+
+La sociedad, en cambio, no ha reaccionado todavía. Con Copérnico y con Darwin pasó igual: la mitad del mundo dijo que no era para tanto, la otra mitad dijo que era el fin, y la conversación se apagó sin acuerdo. Aquí ya se ve el guion. Están los que ven exageración en todo y los que ya se están quedando fuera, y cada uno cree que el otro no está mirando.
+
+Lo que más me pesa es otra cosa: la conversación pública ocurre en dos carriles. Los que tienen que usarla para llegar a fin de mes no tienen tiempo de preguntarse nada. Los que se preguntan casi no la tocan. Y sin fecha no hay debate, hay anécdotas.
+
+Y la culpa, además, se reparte en la dirección equivocada. Es más fácil enojarse con el modelo que con la junta que decidió recortar. La máquina escribe rápido y además aguanta que le echen la culpa.
+
+Al final, no se le puede pedir a la sociedad que reaccione a algo que nunca vio anunciado. El primer contacto no existe como noticia porque no es una noticia: es un cambio de costos que lleva meses creciendo en silencio.
+
 ## Lo de «en semanas»
 
 La parte con la que no me caso es la fecha. No porque el cambio no se esté viendo: se está viendo, y rápido. Se produce más barato cada semana y por lo mismo nadie sabe si algo está bien antes de publicarlo. Pero que un sistema se mejore a sí mismo y que eso lo pueda comprobar alguien que no sea su dueño, eso todavía no pasa en público. Es la misma jaula de siempre: se abarató hacer, no se abarató verificar. El día que eso cambie, lo sabremos. Mientras tanto, la fecha es lo único de esa frase que no trae dato.
